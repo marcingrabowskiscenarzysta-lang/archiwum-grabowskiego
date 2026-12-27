@@ -154,7 +154,7 @@
     "Bot Grabowskiego": "wiersze CC-BY 4.0"
   },
   "monika_waraxa_grabowska": "Nie znajduje się w archiwum (decyzja B — tylko twórczość Marcina)",
-  "status": "staging — repo archiwum-grabowskiego nie istnieje (token nie ma permisji create repo)",
+  "status": "Faza 1: struktura + szablony + 3 scenariusze testowe na repo",
   "wymaga_reki": "github_token_add_archiwum_repo",
   "staging": "/home/ubuntu/bot-grabowski/archiwum_staging/"
 }
