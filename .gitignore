@@ -1,0 +1,5 @@
+# Don't include private full scenarios/photos
+# Only metadata and excerpts
+*.private
+temp_*.mp3
+temp_*.png

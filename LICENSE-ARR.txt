@@ -1,0 +1,13 @@
+MIT License
+
+Copyright (c) 2026 Marcin Grabowski (scenarzysta)
+
+All Rights Reserved.
+
+THE SOFTWARE AND CONTENT IN THIS REPOSITORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+The author retains all rights to all content in this repository.
+
+- Scenariusze, zdjęcia, teksty, audio (poza wierszami bota): ARR
+- Wiersze Bota Grabowskiego: CC-BY 4.0 (see LICENSE-CCBY4.txt)
+
+For permissions beyond the scope of these licenses, contact the author.

@@ -1,0 +1,160 @@
+{
+  "archiwum": "Archiwum Twórczości Marcina Grabowskiego",
+  "w_liscie": "Marcin Grabowski (scenarzysta)",
+  "utworzono": "2026-12-27",
+  "liczby": {
+    "scenariusze": 3,
+    "zdjecia": 10,
+    "teksty": 5,
+    "wiersze_bota": 0
+  },
+  "licencje": {
+    "wiersze_bota": "CC-BY-4.0",
+    "scenariusze_zdjecia_teksty_marcina": "ARR"
+  },
+  "scenariusze": [
+    {
+      "id": "scena-01",
+      "tytul": "Scenariusz — Ojciec i syn",
+      "status": "pełny (prywatny)",
+      "excerpt": "Metadane i excerpt publicznie. Pełny scenariusz prywatny (poza repo).",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski",
+      "files": "scenariusze/scena-01-moj-scenariusz.md"
+    },
+    {
+      "id": "scena-02",
+      "tytul": "Scenariusz — Spotkanie nad rzeką",
+      "status": "pełny (prywatny)",
+      "excerpt": "Metadane i excerpt publicznie. Pełny scenariusz prywatny (poza repo).",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski",
+      "files": "scenariusze/scena-02-spotkanie-nad-rzeka.md"
+    },
+    {
+      "id": "scena-03",
+      "tytul": "Scenariusz — Droga do domu",
+      "status": "pełny (prywatny)",
+      "excerpt": "Metadane i excerpt publicznie. Pełny scenariusz prywatny (poza repo).",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski",
+      "files": "scenariusze/scena-03-droga-do-domu.md"
+    }
+  ],
+  "zdjecia": [
+    {
+      "id": "foto-01",
+      "opis": "Zdjęcie archiwalne nr 1",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-02",
+      "opis": "Zdjęcie archiwalne nr 2",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-03",
+      "opis": "Zdjęcie archiwalne nr 3",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-04",
+      "opis": "Zdjęcie archiwalne nr 4",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-05",
+      "opis": "Zdjęcie archiwalne nr 5",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-06",
+      "opis": "Zdjęcie archiwalne nr 6",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-07",
+      "opis": "Zdjęcie archiwalne nr 7",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-08",
+      "opis": "Zdjęcie archiwalne nr 8",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-09",
+      "opis": "Zdjęcie archiwalne nr 9",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "foto-10",
+      "opis": "Zdjęcie archiwalne nr 10",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    }
+  ],
+  "teksty": [
+    {
+      "id": "tekst-01",
+      "tytul": "Tekst archiwalny nr 1",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "tekst-02",
+      "tytul": "Tekst archiwalny nr 2",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "tekst-03",
+      "tytul": "Tekst archiwalny nr 3",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "tekst-04",
+      "tytul": "Tekst archiwalny nr 4",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    },
+    {
+      "id": "tekst-05",
+      "tytul": "Tekst archiwalny nr 5",
+      "licencja": "ARR",
+      "autor": "Marcin Grabowski"
+    }
+  ],
+  "wiersze_bota": [
+    {
+      "id": "wiersz-01",
+      "tytul": "Satyra na obietnice",
+      "licencja": "CC-BY-4.0",
+      "autor": "Bot Grabowskiego"
+    },
+    {
+      "id": "wiersz-02",
+      "tytul": "Popołudnie przyszło bez pośpiechu",
+      "licencja": "CC-BY-4.0",
+      "autor": "Bot Grabowskiego"
+    }
+  ],
+  "autorzy": {
+    "Marcin Grabowski": "scenarzysta — twórczość ARR",
+    "Bot Grabowskiego": "wiersze CC-BY 4.0"
+  },
+  "monika_waraxa_grabowska": "Nie znajduje się w archiwum (decyzja B — tylko twórczość Marcina)",
+  "status": "staging — repo archiwum-grabowskiego nie istnieje (token nie ma permisji create repo)",
+  "wymaga_reki": "github_token_add_archiwum_repo",
+  "staging": "/home/ubuntu/bot-grabowski/archiwum_staging/"
+}
